@@ -1,0 +1,7 @@
+# Copy this file to db.properties and fill in your local MySQL credentials.
+# Never commit db.properties to version control (it is listed in .gitignore).
+# Alternatively, set environment variables: DB_URL, DB_USER, DB_PASSWORD.
+
+db.url=jdbc:mysql://localhost:3306/pet_adoption_db?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+db.user=petuser
+db.password=CHANGE_THIS_PASSWORD

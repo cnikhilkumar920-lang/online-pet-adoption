@@ -1,0 +1,18 @@
+# Compiled class files and build output
+*.class
+out/
+target/
+
+# Local runtime fallback data files
+data/
+
+# Local database credentials & environment files
+db.properties
+.env
+
+# IDE and OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db

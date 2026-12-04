@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_5_0.xsd"
+         version="5.0">
+    <display-name>Online Pet Adoption System</display-name>
+    <welcome-file-list>
+        <welcome-file>index.html</welcome-file>
+    </welcome-file-list>
+
+    <listener>
+        <listener-class>servlet.AppContextListener</listener-class>
+    </listener>
+
+    <servlet>
+        <servlet-name>StatusServlet</servlet-name>
+        <servlet-class>servlet.StatusServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>StatusServlet</servlet-name>
+        <url-pattern>/api/status</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>AuthServlet</servlet-name>
+        <servlet-class>servlet.AuthServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AuthServlet</servlet-name>
+        <url-pattern>/api/auth/*</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>PetServlet</servlet-name>
+        <servlet-class>servlet.PetServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>PetServlet</servlet-name>
+        <url-pattern>/api/pets</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>AdoptionServlet</servlet-name>
+        <servlet-class>servlet.AdoptionServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AdoptionServlet</servlet-name>
+        <url-pattern>/api/adoptions</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ActivityLogServlet</servlet-name>
+        <servlet-class>servlet.ActivityLogServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ActivityLogServlet</servlet-name>
+        <url-pattern>/api/logs</url-pattern>
+    </servlet-mapping>
+</web-app>
