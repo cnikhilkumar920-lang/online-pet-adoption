@@ -1,15 +1,22 @@
 package core;
 
+<<<<<<< HEAD
 public class Pet {
 
     public static final String STATUS_AVAILABLE = "Available";
     public static final String STATUS_PENDING = "Pending";
     public static final String STATUS_ADOPTED = "Adopted";
 
+=======
+// Pet Model Class with Encapsulation + JDBC support
+public class Pet {
+
+>>>>>>> 7759058274adae02bdd2df73c63492ad860ed929
     private int id;
     private String name;
     private String type;
     private String status;
+<<<<<<< HEAD
     private String applicantEmail;
 
     public Pet(int id, String name, String type, String status) {
@@ -92,5 +99,41 @@ public class Pet {
     public String toString() {
         return "Pet{id=" + id + ", name='" + name + "', type='" + type
                 + "', status='" + status + "', applicant='" + applicantEmail + "'}";
+=======
+
+    // Constructor
+    public Pet(int id, String name, String type, String status) {
+        this.id = id;
+        this.name = name;
+        this.type = type;
+        this.status = status;
+    }
+
+    // Getters (required for DAO + DB access)
+    public int getId() {
+        return id;
+    }
+    public String getName() {
+        return name;
+    }
+    public String getType() {
+        return type;
+    }
+    public String getStatus() {
+        return status;
+    }
+
+    // Display Pet details
+    public void showPetDetails() {
+        System.out.println("Pet ID: " + id);
+        System.out.println("Name: " + name);
+        System.out.println("Type: " + type);
+        System.out.println("Status: " + status);
+    }
+
+    public String getSpecies() {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'getSpecies'");
+>>>>>>> 7759058274adae02bdd2df73c63492ad860ed929
     }
 }

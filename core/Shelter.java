@@ -1,4 +1,8 @@
 package core;
+<<<<<<< HEAD
+=======
+import core.User;
+>>>>>>> 7759058274adae02bdd2df73c63492ad860ed929
 
 public class Shelter extends User {
 
@@ -6,6 +10,7 @@ public class Shelter extends User {
         super(name, email, "SHELTER");
     }
 
+<<<<<<< HEAD
     public Shelter(String name, String email, String salt, String passwordHash) {
         super(name, email, "SHELTER", salt, passwordHash);
     }
@@ -14,6 +19,10 @@ public class Shelter extends User {
         if (pet == null) {
             return;
         }
+=======
+    // Shelter specific functionality
+    public void listPet(Pet pet) {
+>>>>>>> 7759058274adae02bdd2df73c63492ad860ed929
         System.out.println("\nShelter " + name + " listed a new pet for adoption!");
         pet.showPetDetails();
     }
