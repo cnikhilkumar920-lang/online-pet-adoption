@@ -1,22 +1,11 @@
 package core;
-<<<<<<< HEAD
 
 public class Admin extends User {
 
-=======
-import core.User;
-
-
-// uding inheritance we will grant permision to admin to use data of user class
-public class Admin extends User {
-
-    // creating constructor of admin 
->>>>>>> 7759058274adae02bdd2df73c63492ad860ed929
     public Admin(String name, String email) {
         super(name, email, "ADMIN");
     }
 
-<<<<<<< HEAD
     public Admin(String name, String email, String salt, String passwordHash) {
         super(name, email, "ADMIN", salt, passwordHash);
     }
@@ -41,20 +30,8 @@ public class Admin extends User {
     }
 
     @Override
-=======
-    // creating method for approvemethod
-    public void approvePet(Pet p) {
-        System.out.println("\nAdmin " + name + " approved the pet for adoption.");
-    }
-
-   // method for showdetails 
->>>>>>> 7759058274adae02bdd2df73c63492ad860ed929
     public void showDetails() {
         System.out.println("\n(Admin Account)");
         super.showDetails();
     }
-<<<<<<< HEAD
 }
-=======
-}
->>>>>>> 7759058274adae02bdd2df73c63492ad860ed929

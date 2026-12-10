@@ -1,6 +1,5 @@
 package core;
 
-<<<<<<< HEAD
 import java.util.function.Consumer;
 
 public class NotificationThread extends Thread {
@@ -44,27 +43,5 @@ public class NotificationThread extends Thread {
         if (statusCallback != null) {
             statusCallback.accept(done);
         }
-=======
-public class NotificationThread extends Thread {
-
-    private String message;
-
-    public NotificationThread(String message) {
-        this.message = message;
-    }
-
-   
-    public void run() {
-        // Simulating background notification sending work
-        for (int i = 1; i <= 3; i++) {
-            System.out.println("[Notification] " + message + " (Sending..." + i + ")");
-            try {
-                Thread.sleep(1000); // delay for realism
-            } catch (InterruptedException e) {
-                System.out.println("Error in thread!");
-            }
-        }
-        System.out.println("[Notification Sent Successfully!]");
->>>>>>> 7759058274adae02bdd2df73c63492ad860ed929
     }
 }
